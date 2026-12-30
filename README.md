@@ -17,8 +17,11 @@ Báo cáo đầy đủ: [BaoCao.pdf](BaoCao.pdf).
 
 Suy luận 360 ảnh kiểm thử trên kit:
 
+https://github.com/user-attachments/assets/3a4e2a66-2d31-4815-b870-65ef80c3da64
 
 Nhận dạng chữ số vẽ trực tiếp trên máy tính:
+
+https://github.com/user-attachments/assets/d607ae8d-6428-4400-9f2d-dc8fa329a696
 
 
 ## Kiến trúc
