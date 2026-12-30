@@ -1,0 +1,29 @@
+Do chinh xac do tren kit      : 341/360 = 94.72%
+Dac trung FPGA trung C tren ARM: 360/360 anh
+Dac trung va diem trung PC     : 360/360 anh
+Chu so kit trung PC            : 360/360 anh
+So chu ky IP                   : [263]
+
+Thoi gian trung binh moi anh (us), 20 luot/anh
+  Conv, C viet thang           : 199.45
+  Conv, C toi uu               : 36.55
+  Conv, FPGA nap ca he so      : 30.69
+  Conv, FPGA he so nap san     : 26.73
+  Lop tuyen tinh tren ARM      : 12.55
+  Tron ven: C toi uu 49.10, FPGA 39.29, nhanh hon 1.25 lan
+
+Ma tran nham lan (hang = nhan dung, cot = kit doan)
+        0   1   2   3   4   5   6   7   8   9
+  0 :  36   0   0   0   0   0   0   0   0   0
+  1 :   0  36   0   0   0   0   0   0   1   0
+  2 :   0   1  34   0   0   0   0   0   0   0
+  3 :   0   0   1  30   0   3   0   0   1   2
+  4 :   0   2   0   0  34   0   0   0   0   0
+  5 :   0   0   0   0   0  36   0   0   0   0
+  6 :   0   2   0   0   0   0  34   0   0   0
+  7 :   0   0   0   0   0   0   0  36   0   0
+  8 :   0   4   0   0   1   0   0   0  30   0
+  9 :   0   1   0   0   0   0   0   0   0  35
+
+PASS
+Tong thoi gian chay: 22.2 s

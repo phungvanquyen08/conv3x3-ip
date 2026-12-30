@@ -1,0 +1,11 @@
+*.bat  text eol=crlf
+*.sh   text eol=lf
+*.bit  binary
+*.elf  binary
+*.xsa  binary
+*.npz  binary
+soc/*.rpt linguist-generated
+soc/design_1.tcl linguist-generated
+ip_repo/** linguist-generated
+sim/vectors.txt linguist-generated
+sw/fw/digit_data.h linguist-generated

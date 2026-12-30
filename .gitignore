@@ -1,0 +1,16 @@
+# Vivado, XSim
+sim/build/
+soc/build/
+xsim.dir/
+.Xil/
+*.jou
+*.log
+*.pb
+*.wdb
+
+# Vitis
+sw/vitis/
+
+# Python
+__pycache__/
+sw/pc/ket_qua_360.*
